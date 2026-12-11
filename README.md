@@ -1,16 +1,14 @@
-## Hi there 👋
+# Привет! 👋 Я QTine28
 
-<!--
-**QTine28/QTine28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Студент, изучаю IT и веб-разработку
+💻 Учусь делать сайты и автоматизацию
 
-Here are some ideas to get you started:
+## 🛠️ Навыки
+- HTML / CSS
+- Git и GitHub
+- Telegram-боты
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Мои проекты
+- [groups2613](https://github.com/QTine28/groups2613) — учебные веб-странички (takopi, arcade, chess, pvz)
+---
+⭐ Спасибо, что заглянул!
